@@ -1,1 +1,2 @@
-Bienvenue sur Git & Github
+Bienvenue sur Git & Github,
+Vous allez apprecier ce parcour.
